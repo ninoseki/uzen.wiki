@@ -1,5 +1,3 @@
-# Installation
-
 ```bash
 git clone https://github.com/ninoseki/uzen
 cd uzen
@@ -10,7 +8,7 @@ cd frontend
 npm install
 ```
 
-# Database initialization
+## Database initialization
 
 Copy `.env.sample` over to `.env` and edit the parameters to match your environment.
 
@@ -37,7 +35,7 @@ Then run the following to create your application's database tables and perform 
 python init_db.py
 ```
 
-# Deployment
+## Deployment
 
 ```bash
 # Build frontend assets
