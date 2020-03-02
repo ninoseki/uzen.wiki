@@ -32,7 +32,7 @@ Note that `APP_MODELS` is a customizable parameter.
 Then run the following to create your application's database tables and perform the initial migration.
 
 ```bash
-python init_db.py
+alembic upgrade head
 ```
 
 ## Deployment
