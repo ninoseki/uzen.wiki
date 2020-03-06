@@ -27,7 +27,7 @@ DATABASE_URL=sqlite:////tmp/uzen.db
 APP_MODELS=uzen.models,
 ```
 
-Note that `APP_MODELS` is a customizable parameter.
+Note that `APP_MODELS` is not a customizable parameter.
 
 Then run the following to create your application's database tables and perform the initial migration.
 
