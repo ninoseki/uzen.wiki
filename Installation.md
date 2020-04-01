@@ -21,7 +21,7 @@ cd frontend
 npm install
 ```
 
-## Database initialization
+### Database initialization
 
 Copy `.env.sample` over to `.env` and edit the parameters to match your environment.
 
@@ -48,7 +48,7 @@ Then run the following to create your application's database tables and perform 
 alembic upgrade head
 ```
 
-## Deployment
+### Deployment
 
 ```bash
 # Build frontend assets
