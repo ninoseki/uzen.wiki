@@ -1,3 +1,16 @@
+## Install with Docker
+
+```bash
+git clone https://github.com/ninoseki/uzen
+docker build -t uzen .
+docker run -i -d -p 8000:8000 uzen
+```
+
+Your application is running at: http://localhost:8000/ in your browser.
+
+
+## Manual install
+
 ```bash
 git clone https://github.com/ninoseki/uzen
 cd uzen
