@@ -1,3 +1,9 @@
+## Deploy to Heroku
+
+The easiest way to try Uzen is deploying it on Heroku. It works on Heroku free dyno.
+
+[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/ninoseki/uzen)
+
 ## Install with Docker
 
 ```bash
@@ -7,7 +13,6 @@ docker run -i -d -p 8000:8000 uzen
 ```
 
 Your application is running at: http://localhost:8000/ in your browser.
-
 
 ## Manual install
 
