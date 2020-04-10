@@ -1,4 +1,3 @@
-- Node.js
-- Python3 (and [pipenv](https://github.com/pypa/pipenv))
-  - This app is tested with Python 3.8.
-- SQLite
+- Node.js 13
+- Python 3.8
+- SQLite 3
