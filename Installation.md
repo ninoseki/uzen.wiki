@@ -26,7 +26,7 @@ cd frontend
 npm install
 ```
 
-### Database initialization
+### Deployment
 
 Copy `.env.sample` over to `.env` and edit the parameters to match your environment.
 
@@ -40,15 +40,13 @@ LOG_LEVEL=INFO
 LOG_BACKTRACE=True
 
 # Database
+## SQLite
 DATABASE_URL=sqlite:////tmp/uzen.db
-```
-Then run the following to create your application's database tables and perform the initial migration.
-
-```bash
-alembic upgrade head
+## MySQL
+DATABASE_URL=mysql://myuser:mypass:pass@db.host:3306/somedb
 ```
 
-### Deployment
+The database will be initialized when the app is started.
 
 ```bash
 # Build frontend assets
