@@ -1,3 +1,6 @@
-- Node.js 13
-- Python 3.8
-- SQLite 3
+- Frontend:
+  - Node.js 13
+- Backend:
+  - Python 3.8
+- Database:
+  - SQLite 3 or MySQL 5.7
