@@ -1,25 +1,33 @@
+## ASGI server configuration
+
+Uzen is built on FastAPI, Starlette and Uvicorn.
+
+Please refer to [the official Uvicorn doc](https://www.uvicorn.org/) for learning how to configure the ASGI server.
+
+## Application configuration 
+
 Configuration should be stored in environment variables, or in a ".env".
 
-## Configuration precedence
+### Configuration precedence
 
 The order in which configuration values are read is:
 
 - From an environment variable.
 - From the ".env" file.
 
-## Configuration items
+### Configuration items
 
-### General configuration
+#### General configuration
 
 - **DEBUG**: Whether the app starts in debug mode or not.
 
-### Logging configuration
+#### Logging configuration
 
 - **LOG_FILE**: A path to the log file.
 - **LOG_LEVEL**: A level of logging. 
 - **LOG_BACKTRACE**: Whether the exception trace should display the variables values.
 
-### Database configuration
+#### Database configuration
 
 - **DATABASE_URL**: Database configuration in a URL form.
   - Format: `DB_TYPE://USERNAME:PASSWORD@HOST:PORT/DB_NAME?PARAM1=value&PARAM2=value`
@@ -27,7 +35,7 @@ The order in which configuration values are read is:
     - SQLite: `sqlite:///data/db.sqlite`
     - MySQL: `mysql://myuser:mypass:pass@db.host:3306/somedb`
 
-### Puppeteer configuration
+#### Puppeteer configuration
 
 In general, uzen automatically downloads a chromium executable and uses it.
 
@@ -37,7 +45,7 @@ In such case, you can connect to external chromium by specifying the endpoint of
 
 - **BROWSER_WS_ENDPOINT**: `wss://HOST/`
 
-### Example
+#### Example
 
 ```
 DEBUG=False
@@ -50,4 +58,3 @@ DATABASE_URL=mysql://root@127.0.0.1:3306/uzen
 
 BROWSER_WS_ENDPOINT=wss://chrome.browserless.io/
 ```
-
