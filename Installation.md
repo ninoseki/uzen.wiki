@@ -46,6 +46,8 @@ DATABASE_URL=sqlite:////tmp/uzen.db
 DATABASE_URL=mysql://myuser:mypass:pass@db.host:3306/somedb
 ```
 
+Please check [Configuration](https://github.com/ninoseki/uzen/wiki/Configuration) for more details.
+
 The database will be initialized when the app is started.
 
 ```bash
