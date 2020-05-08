@@ -19,7 +19,8 @@ The order in which configuration values are read is:
 
 #### General configuration
 
-- **DEBUG**: Whether the app starts in debug mode or not.
+- **DEBUG**: Whether the app starts in debug mode or not. (default = False)
+- **ENABLE_HTTPX_FALLBACK**: Whether fallback to [HTTPX](https://www.python-httpx.org/) when something goes wrong with Puppeteer to access a website or not. (default = True)
 
 #### Logging configuration
 
@@ -49,6 +50,7 @@ In such case, you can connect to external chromium by specifying the endpoint of
 
 ```
 DEBUG=False
+ENABLE_HTTP_FALLBACK=True
 
 LOG_FILE=/tmp/uzen.log
 LOG_LEVEL=DEBUG
