@@ -33,7 +33,7 @@ The order in which configuration values are read is:
   - Format: `DB_TYPE://USERNAME:PASSWORD@HOST:PORT/DB_NAME?PARAM1=value&PARAM2=value`
   - e.g.:
     - SQLite: `sqlite:///data/db.sqlite`
-    - MySQL: `mysql://myuser:mypass:pass@db.host:3306/somedb`
+    - MySQL: `mysql://myuser:mypass@db.host:3306/somedb`
 
 #### Puppeteer configuration
 
