@@ -1,6 +1,8 @@
 - Frontend:
-  - Node.js 13
+  - Node.js 14
 - Backend:
   - Python 3.8
 - Database:
-  - SQLite 3 or MySQL 5.7
+  - MySQL 8 (or SQLite 3)
+  - Minio 
+
