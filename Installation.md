@@ -5,7 +5,7 @@ git clone https://github.com/ninoseki/uzen
 cd uzen
 
 cp env.sample .env
-# edit .env and change 'CHANGE_ME`.
+# edit .env and change "CHANGE_ME".
 vim .env
 
 docker-compose up -d
