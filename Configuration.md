@@ -36,13 +36,17 @@ The order in which configuration values are read is:
     - SQLite: `sqlite:///data/db.sqlite`
     - MySQL: `mysql://myuser:mypass@db.host:3306/somedb`
 
+#### Redis configuration
+
+- - **REDIS_URL**: REDIS configuration in a URL form.
+  - Format: `redis://USERNAME:PASSWORD@HOST:PORT/DB_NAME`
+
 #### MinIO configuration
 
 - **MINIO_ENDPOINT**: Hostname of a S3 service.
 - **MINIO_ACCESS_KEY**: Access key (aka user ID) of your account in S3 service.   
 - **MINIO_SECRET_KEY**: Secret Key (aka password) of your account in S3 service.
 - **MINIO_SECURE**: Flag to indicate to use secure (TLS) connection to S3 service or not.
-
 
 #### Other configuration
 
