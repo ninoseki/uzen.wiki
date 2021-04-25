@@ -4,6 +4,5 @@
   - Python 3.9
 - Database:
   - MySQL 8 (or SQLite 3)
-  - Minio (for storing screenshots/png files)
-  - Redis (for caching)
-
+  - Minio (for storing screenshots)
+  - Redis (for caching & job queue)
