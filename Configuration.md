@@ -38,7 +38,7 @@ The order in which configuration values are read is:
 
 #### Redis configuration
 
-- - **REDIS_URL**: REDIS configuration in a URL form.
+- **REDIS_URL**: REDIS configuration in a URL form.
   - Format: `redis://USERNAME:PASSWORD@HOST:PORT/DB_NAME`
 
 #### MinIO configuration
