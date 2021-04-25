@@ -4,7 +4,7 @@
 
 ## Frontend
 
-- [Vue.js (v2])(https://vuejs.org/)
+- [Vue.js(v2)](https://vuejs.org/)
 
 ## API
 
