@@ -2,3 +2,5 @@
   - Lookyloo is a web interface that allows users to capture a website page and then display a tree of domains that call each other.
 - [url-sandbox](https://github.com/qeeqbox/url-sandbox)
   - Scalable URL Sandbox for analyzing URLs and Domains from phishing attacks
+- [WitnessMe](https://github.com/byt3bl33d3r/WitnessMe)
+  - Web Inventory tool, takes screenshots of webpages using Pyppeteer (headless Chrome/Chromium) and provides some extra bells & whistles to make life easier.
